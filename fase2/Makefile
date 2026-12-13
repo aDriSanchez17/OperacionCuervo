@@ -1,7 +1,7 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra -O2
 TARGET = fase2
-SRC = fase2.cpp
+SRC = main.cpp
 
 all: $(TARGET)
 
